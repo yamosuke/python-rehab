@@ -1,9 +1,9 @@
 {
   "folders": [
-	{
-		"name": "python-rehab",
-		"path": "."
-	}
-],
-  "settings": {}
+    {
+      "name": "python-rehab",
+      "path": ".",
+    },
+  ],
+  "settings": {},
 }
